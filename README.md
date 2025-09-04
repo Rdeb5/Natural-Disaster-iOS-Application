@@ -1,0 +1,1 @@
+This app uses NASA's EONET API to pull data of natural disasters around the world and get information on them. In addition, the user can filter based on type of disaster( earthquake, tsunami,...), recency, and more. The user can also save natural disasters that they are interested in and want to easily access again. 
